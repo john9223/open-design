@@ -1,0 +1,346 @@
+.workflow-container {
+  margin-top: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.workflow-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.workflow-header h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.8rem;
+}
+
+.workflow-status {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.workflow-section {
+  border-bottom: 1px solid #eee;
+  padding: 30px;
+}
+
+.workflow-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.step-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.section-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.section-content {
+  padding-left: 55px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-item label {
+  font-size: 0.85rem;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  max-width: fit-content;
+}
+
+.badge-primary {
+  background: #e8eef7;
+  color: #667eea;
+}
+
+.badge-secondary {
+  background: #f0e8f7;
+  color: #764ba2;
+}
+
+.badge-info {
+  background: #e8f4f8;
+  color: #0899c4;
+}
+
+.badge-success {
+  background: #e8f7ef;
+  color: #27ae60;
+}
+
+.details-section {
+  margin-top: 25px;
+}
+
+.details-section h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.requirement-list,
+.audience-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.requirement-tag,
+.audience-tag {
+  background: #f0f0f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #555;
+  border-left: 3px solid #667eea;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.resource-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.resource-label {
+  font-size: 0.85rem;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.resource-value {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.craft-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.craft-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f8f9fa;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+.craft-icon {
+  font-size: 1.2rem;
+}
+
+.craft-name {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.execution-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.execution-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.execution-item .label {
+  font-size: 0.85rem;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.execution-item .value {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.status-executing {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.workflow-id {
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #667eea;
+  border: 1px solid #e0e0e0;
+  word-break: break-all;
+}
+
+.server-info {
+  background: #e8eef7;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.server-info h4 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.server-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.workflow-summary {
+  background: linear-gradient(135deg, #e8eef7 0%, #f0e8f7 100%);
+  padding: 40px 30px;
+  text-align: center;
+  border-top: 2px solid #eee;
+}
+
+.summary-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.workflow-summary h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.workflow-summary p {
+  margin: 0 0 20px 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.summary-details {
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto 0;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.summary-details strong {
+  color: #333;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.summary-details ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.summary-details li {
+  color: #666;
+  margin: 8px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.summary-details li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #27ae60;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .workflow-section {
+    padding: 20px;
+  }
+
+  .section-content {
+    padding-left: 0;
+  }
+
+  .section-header {
+    margin-bottom: 20px;
+  }
+
+  .info-grid,
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-summary {
+    padding: 25px 20px;
+  }
+}
